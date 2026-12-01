@@ -1,6 +1,10 @@
-# noqeri-std-env
+# Env ()
 
-Part of the Noqeri project ecosystem.
+**Environment.**
+
+## Overview
+
+Env provides access to environment variables, process environment settings, and runtime environment information.
 
 ## License
 
