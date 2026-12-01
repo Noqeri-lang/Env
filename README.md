@@ -1,4 +1,4 @@
-# Env (noqeri-std-env)
+# Env
 
 **Environment.**
 
